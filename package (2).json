@@ -1,0 +1,15 @@
+{
+  "name": "grover-production-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Floor plan supervisor dashboard and production estimator with shared Netlify Database persistence",
+  "dependencies": {
+    "@netlify/database": "^1.0.0",
+    "@netlify/functions": "^2.8.2",
+    "drizzle-orm": "^1.0.0-beta.22"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^1.0.0-beta.22",
+    "typescript": "^6.0.3"
+  }
+}
